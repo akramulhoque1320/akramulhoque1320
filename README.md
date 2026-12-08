@@ -64,7 +64,7 @@ I'm **Akram**, a **full-stack software engineer** at **Infinity Vision** in Dhak
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akramulhoque1320&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1f75b9&icon_color=f7b733" alt="GitHub stats" />
+  <img src="./profile/stats.svg" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=akramulhoque1320&theme=tokyonight&hide_border=true&background=0D1117&ring=8E2D80&fire=F7B733&currStreakLabel=1F75B9" alt="Contribution streak" />
 </p>
 
