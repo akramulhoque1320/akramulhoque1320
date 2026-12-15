@@ -19,7 +19,7 @@
 
 ### 👋 About me
 
-I'm **Akram**, a **full-stack software engineer** at **Infinity Vision** in Dhaka with **4+ years of experience** (previously Digital Hub Bangladesh and Tai Global). I design and build software end to end — system design, backend APIs and databases, user interfaces, testing and deployment — with a focus on **performance, security and clean, maintainable code**.
+I'm **Akram**, a **senior software engineer** at **Infinity Vision** in Dhaka with **4+ years of experience** (previously Delta Dev and Digital Hub Bangladesh), and a **B.Sc. in CSE** from Northern University Bangladesh. I design and build software end to end — system design, backend APIs and databases, user interfaces, testing and deployment — with a focus on **performance, security and clean, maintainable code**.
 
 `TypeScript` · `JavaScript` · `Python` · `PHP` · `Java` · `React` · `Node.js` · `SQL & NoSQL` · `Docker` · 🌱 learning **system design**
 
